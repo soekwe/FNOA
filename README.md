@@ -1,2 +1,0 @@
-# FNOA
-Fishnet Optimization Algorithm 
